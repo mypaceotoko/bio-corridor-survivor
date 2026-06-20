@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor/IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node.js (if used for build tools in future)
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Local environment
+.env
+.env.local
+
+# Build artifacts
+dist/
+build/
+
+# Misc
+.git/
